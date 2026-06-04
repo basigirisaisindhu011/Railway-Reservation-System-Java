@@ -1,0 +1,8 @@
+=========================
+PNR: 1780577884555
+Passenger: sai
+Train: Rajdhani Express
+Seat No: S1-01
+Fare: ₹1450.0
+Status: CONFIRMED
+=========================
